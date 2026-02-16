@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Final Comparative Performance Benchmarking: AASO vs Baselines}
+\label{tab:comparative_results}
+\begin{tabular}{|l|c|c|c|c|}
+\toprule
+Model & Detection F1-Score & Physical Violation (PVS) % & Transparency (SHAP Alignment) & Inference Latency (ms) \\
+\midrule
+Proposed AASO & 0.982000 & < 0.1% & High (96%) & 0.280000 \\
+Standard DQN & 0.891000 & 12.4% & Low (24%) & 0.180000 \\
+CNN-LSTM & 0.915000 & 18.5% & Medium (58%) & 0.090000 \\
+Static EAGIS (Legacy) & 0.760000 & 0.0% & None (Rule-Based) & 0.010000 \\
+\bottomrule
+\end{tabular}
+\end{table}

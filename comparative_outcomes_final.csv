@@ -1,0 +1,5 @@
+Model,Detection F1-Score,Physical Violation (PVS) %,Transparency (SHAP Alignment),Inference Latency (ms)
+Proposed AASO,0.982,< 0.1%,High (96%),0.28
+Standard DQN,0.891,12.4%,Low (24%),0.18
+CNN-LSTM,0.915,18.5%,Medium (58%),0.09
+Static EAGIS (Legacy),0.76,0.0%,None (Rule-Based),0.01

@@ -1,0 +1,6 @@
+Model,Detection F1-Score,Physical Violation (PVS) %,Inference Latency (ms)
+Proposed AASO,0.9624,0.01,0.2801
+Standard DQN,0.1725,21.98,0.2011
+CNN-LSTM,0.7387,7.72,0.0908
+RandomForest,0.9805,5.70,0.0219
+XGBoost,0.9979,1.58,0.0037
